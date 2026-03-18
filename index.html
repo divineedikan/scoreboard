@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 >Basketball Scoreboard</h1>
+    <div class="scoreboard">
+    <div style="color: rgba(206, 201, 201, 0.966);" class="homescore">
+        <h2 >HOME</h2>
+        <h3 id="homeScore">0</h3>
+        <button onclick="plusone()">+1</button>
+        <button onclick="plustwo()">+2</button>
+        <button onclick="plusthree()">+3</button>
+    </div>
+
+    <div div style="color: rgba(206, 201, 201, 0.966);" class="awayscore">
+        <h2>GUEST</h2>
+        <h3 id="visitorScore">0</h3>
+        <button onclick="plusonee()">+1</button>
+        <button onclick="plustwoo()">+2</button>
+        <button onclick="plusthreee()">+3</button>
+    </div>
+    </div>
+    <div class="fouls">
+        <p>Total-fouls: <span id="foul">0</span></p> 
+        <p class="foulnumber" onclick="foul()">+1</p>
+    </div>
+    <button class="newgame" onclick="restart()">New game</button>
+
+
+    
+
+
+<script src="index.js"></script>  
+</body>
+</html>

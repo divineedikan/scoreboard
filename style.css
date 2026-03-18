@@ -1,0 +1,42 @@
+body{
+    text-align: center;
+    background-color: darkcyan;
+    
+}
+h1{
+    color: rgb(77, 28, 5);
+    text-decoration: underline;
+}
+.homescore{
+    border: 1px solid white;
+    padding: 20px;
+}
+.awayscore{
+    border: 1px solid white;
+    padding: 20px;
+
+}
+.scoreboard{
+    margin: 80px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.newgame{
+    border: none;
+    padding: 8px;
+    border-radius: 4px;
+}
+.fouls{
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 20px;
+}
+.foulnumber{
+    background-color: white;
+    padding: 2px;
+    
+}
+.foulnumber:hover{
+    cursor: pointer;
+}
